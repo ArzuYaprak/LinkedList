@@ -1,69 +1,34 @@
-# Bağlı Liste (Linked List) Uygulaması - C++
+# Singly Linked List in C++
 
-Bu proje, C++ dilinde tek yönlü (singly) bağlı liste veri yapısının temel işlemlerini içermektedir.
+C++ implementation of a singly linked list with insertion, deletion, traversal and destructor cleanup.
 
-## 🔧 Özellikler
+**Türkçe:** Başa, sona ve düğüm sonrasına ekleme; silme ve listeleme işlemleri içeren C++ bağlı liste örneği.
 
-- Başa eleman ekleme (`insertAtBeginning`)
-- Sona eleman ekleme (`insertAtEnd`)
-- Belirli bir düğümden sonra eleman ekleme (`insertAfter`)
-- Belirli bir değeri silme (`deleteValue`)
-- Listeyi yazdırma (`printList`)
-- Destructor (yıkıcı fonksiyon) ile bellek temizliği
+## Technology
 
-## 🧠 Kullanılan Yapılar
+C++ · Pointers · Dynamic allocation
 
-- `Node` yapısı: Veriyi (`int data`) ve bir sonraki düğümün adresini (`Node* next`) tutar.
-- `LinkedList` sınıfı: Tüm işlemleri kapsayan sınıftır, `head` pointer'ı ile liste yönetilir.
+## What it demonstrates
 
-## ▶️ Örnek Akış
+- Insert at the beginning, end or after a chosen node.
+- Delete a value and print the list.
+- Release allocated nodes in the class destructor.
 
-1. Listeye başa ve sona elemanlar eklenir.
-2. Değeri `15` olan düğüm bulunduktan sonra `insertAfter()` ile hemen arkasına `56` eklenir.
-3. Değeri `10` olan düğüm silinir.
-4. Son hali `printList()` fonksiyonu ile yazdırılır.
+## Getting started
 
-## 🖥️ Kod Çıktısı (Örnek)
+Use a C++ compiler. From the repository root:
 
-15 -> 10 -> 20 -> 30 -> NULL
-15 -> 56 -> 20 -> 30 -> NULL
+```sh
+g++ -std=c++11 -Wall -Wextra "exp1.cpp" -o linked_list
+./linked_list
+```
 
-## 💾 Bellek Güvenliği
+On Windows, the executable is normally `linked_list.exe`. Compile examples separately when they each define `main()`.
 
-Destructor fonksiyonu sayesinde tüm düğümler program sonunda serbest bırakılır (delete işlemiyle), böylece bellek sızıntısı önlenir.
+## Code map
 
----
+- [`exp1.cpp`](<exp1.cpp>): node structure, linked-list class and demo
 
-# Linked List Application - C++
+## Current scope
 
-This project implements the basic operations of a singly linked list in C++.
-
-## 🔧 Features
-
-- Insert at beginning (`insertAtBeginning`)
-- Insert at end (`insertAtEnd`)
-- Insert after a specific node (`insertAfter`)
-- Delete a node by value (`deleteValue`)
-- Print the list (`printList`)
-- Destructor for memory cleanup
-
-## 🧠 Data Structures
-
-- `Node` struct: Holds integer data and pointer to the next node.
-- `LinkedList` class: Manages the list with a `head` pointer and supports various operations.
-
-## ▶️ Example Flow
-
-1. Elements are added to the beginning and end of the list.
-2. After finding the node with value `15`, `56` is inserted immediately after it using `insertAfter()`.
-3. Node with value `10` is deleted.
-4. Final list state is printed using `printList()`.
-
-## 🖥️ Sample Output
-
-15 -> 10 -> 20 -> 30 -> NULL
-15 -> 56 -> 20 -> 30 -> NULL
-
-## 💾 Memory Safety
-
-A destructor is implemented to ensure all nodes are properly deleted at the end of the program, preventing memory leaks.
+A data-structure exercise. A destructor is present; that alone is not a complete memory-safety or copy-semantics guarantee.
